@@ -1,0 +1,540 @@
+/* for file <app.blade.php>*/
+.navbar {
+    min-height: 80px;
+}
+
+/* end of file <app.blade.php>*/
+
+/* for file <home.blade.php>*/
+.banner {
+    background-image: url('/images/banner.jpg');
+    width: 100%;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: inset 0 0 0 400px rgba(0, 0, 0, 0.4);
+
+    & h1 {
+        font-size: 5em;
+        font-weight: bold;
+    }
+}
+
+.main {
+    margin-top: 80px;
+    padding: 0 70px 0 70px;
+
+    & img:nth-child(1) {
+        width: 100%;
+        height: auto;
+    }
+
+    & article {
+        margin-top: 50px;
+        padding: 0 70px 0 70px;
+
+        & .title {
+            color: rgb(211, 0, 0);
+            font-size: 2.1em;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        & .heading {
+            font-size: 2.1em;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        & .subheading {
+            color: rgb(211, 0, 0);
+            font-size: 1.7em;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        & p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        & .avatar {
+            margin: 30px 0 30px 0;
+
+            & img {
+                width: 250px;
+                height: 250px;
+                border-radius: 50%;
+            }
+
+            & .someone_says {
+                border-left: 5px solid lightgray;
+                padding: 0 20px 0 20px;
+                width: 700px;
+                font-size: 25px;
+                margin-top: 20px;
+                margin-bottom: 40px;
+                text-align: start;
+                font-weight: bold;
+            }
+
+            & .someone {
+                width: 700px;
+                padding-right: 20px;
+                font-size: 1.3em;
+                text-align: end;
+            }
+        }
+
+        & hr {
+            border: none;
+            height: 2.5px;
+            width: 100px;
+            background-color: black;
+            margin-bottom: 50px;
+        }
+
+        .instructor_carousels {
+            width: calc(100% + 200px) !important;
+            height: 400px;
+            margin: 0 0 80px -100px;
+            overflow: hidden;
+
+            .instructor_carousel {
+                display: flex;
+                padding: 0 100px 0 100px;
+
+                & img {
+                    width: 50% !important;
+                    height: 400px;
+                    object-fit: cover;
+                }
+
+                & .instructor_carousel_content {
+                    width: 50%;
+                    border: 1px solid black;
+                    text-align: left;
+                    padding: 10px;
+
+                    & div:nth-child(1) {
+                        font-size: 25px;
+                    }
+
+                    & div:not(:nth-child(1)) {
+                        font-size: 15px;
+                        margin-top: 10px;
+                    }
+                }
+            }
+
+            .carousel_control_icon {
+                font-size: 50px;
+                color: black;
+            }
+        }
+
+        .horses {
+            display: flex;
+            gap: 3%;
+            justify-content: space-between;
+            flex-wrap: wrap;
+
+            & .horse {
+                width: 31%;
+
+                & img {
+                    object-fit: cover;
+                    width: 100%;
+                    height: 300px;
+                }
+
+                & p {
+                    text-align: center;
+                    margin-top: 10px;
+                }
+            }
+        }
+    }
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    background-color: black;
+    color: white;
+    margin-top: 50px;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+/* end of file <home.blade.php>*/
+
+/* for file <users/index.blade.php> */
+
+.rotate {
+    display: inline-block;
+    transform: rotate(180deg);
+}
+
+/* for file <agenda.blade.php>*/
+.agenda_content_main {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    height: 100% !important;
+    .side_nav {
+        height: 100vh;
+        width: 250px;
+        border: 1px solid darkgray;
+        position: sticky;
+        top: 0;
+        left: 0;
+        background-color: white;
+        padding-top: 20px;
+        & ul {
+            list-style-type: none;
+            padding-left: 0;
+            & li {
+                margin-bottom: 5px;
+                & a {
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+                    padding: 5px 15px 5px 5px;
+                    color: black;
+                    text-decoration: none;
+                    font-size: 1em;
+                    margin: 0 10px 0 10px;
+                }
+                & a:hover {
+                    background-color: #f0f0f0;
+                }
+            }
+        }
+    }
+    & .main_agenda {
+        width: calc(100% - 250px);
+        .agenda_header {
+            z-index: 999;
+            width: 100% !important;
+            height: 70px;
+            padding-left: 50px;
+            display: flex;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            left: 0;
+            background-color: #071356;
+            color: white;
+        }
+        .agenda_content {
+            width: 100% !important;
+            height: auto;
+            & .current_timeline {
+                position: absolute;
+                width: calc(100% - 250px);
+                height: 1px;
+                background-color: red;
+                z-index: 997;
+            }
+            & .agenda_filter {
+                z-index: 999;
+                display: flex;
+                align-items: center;
+                padding-left: 50px;
+                width: 100% !important;
+                height: 65px;
+                position: sticky;
+                top: 70px;
+                background-color: white;
+                gap: 10px;
+            }
+            & .agenda_days_leads {
+                z-index: 996;
+                display: flex;
+                width: calc(100% - 100px);
+                margin-left: 100px;
+                position: sticky;
+                top: 135px;
+                background-color: white;
+                & div {
+                    width: calc(100% / 7);
+                    height: 25px;
+                    text-align: center;
+                    background-color: #f0f0f0;
+                    border: 2px solid #f8f9fa;
+                }
+            }
+            & .currentDate {
+                background-color: #091972 !important;
+                color: white;
+            }
+            & .agenda {
+                display: flex;
+                & .agenda_schedule {
+                    display: block !important;
+                    position: sticky;
+                    left: 0;
+                    z-index: 996;
+                    border-top: 25px solid #f9fafa;
+                    margin-top: -25px;
+                    & div {
+                        background-color: #f4f4f6;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border-top: 1px solid #d6d7d7;
+                        border-bottom: 1px solid #d6d7d7;
+                        width: 40px;
+                        height: 55px;
+
+                    }
+                }
+                & .agenda_time {
+                    background-color: #f9fafa;
+                    color: rgb(60, 60, 60);
+                    border-top: 25px solid #f9fafa;
+                    margin-top: -35px;
+                    display: block !important;
+                    border-right: 1px solid rgb(203, 203, 203);
+                    position: sticky;
+                    left: 40px;
+                    z-index: 996;
+                    & div {
+                        display: flex;
+                        justify-content: center;
+                        width: 60px;
+                        height: 110px;
+                    }
+                }
+                & .agenda_days {
+                    display: flex;
+                    width: 100%;
+                    & .lesson_col {
+                        position: relative;
+                        display: flex;
+                        justify-content: center;
+                        background-color: #f9fafa !important;
+                        width: calc(100% / 7);
+                        border-right: 1px solid rgb(203, 203, 203);
+                        & .lesson {
+                            color: black;
+                            text-decoration: none;
+                            background-color: #f1e6ff;
+                            border-left: 3px solid #9b4dff;
+                            position: absolute;
+                            width: calc(100% - 2px);
+                            padding-left: 5px;
+                            & span {
+                                overflow: hidden;
+                                white-space: nowrap;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+/* end of file <agenda.blade.php>*/
+
+/* for file <lesson/show.blade.php>*/
+.comment-section {
+    margin: 30px 0 0 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    font-family: Arial, sans-serif;
+    h4 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+    & form {
+        display: flex;
+        margin-bottom: 20px;
+        textarea {
+            margin-right: 5px;
+            height: 30px;
+            width: 500px;
+            max-width: 100%;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            resize: vertical;
+        }
+    }
+    button {
+        height: 30px;
+        padding: 0 5px;
+    }
+    .comment-box {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+        div {
+            b {
+                font-weight: bold;
+                color: #444;
+            }
+            span {
+                font-size: 12px;
+                color: #888;
+                margin-left: 8px;
+                white-space: nowrap;
+            }
+            .edit_button, .delete_button {
+                font-size: 15px;
+                cursor: pointer;
+                background: none;
+                border: none;
+            }
+        }
+        p {
+            margin: 0;
+            font-size: 15px;
+            color: #444;
+        }
+    }
+}
+/* end of file <lesson/show.blade.php>*/
+
+
+
+
+/* mobile layout */
+@media (max-width: 768px) {
+    /* for file <app.blade.php>*/
+    /*style hier*/
+    /* end of file <app.blade.php>*/
+
+    /* for file <home.blade.php>*/
+    .banner {
+        height: 200px;
+        & h1 {
+            font-size: 3em;
+        }
+    }
+
+    .main {
+        padding: 0 20px 0 20px !important;
+        & img:nth-child(1) {
+            width: 100%;
+            height: auto;
+        }
+        & article {
+            padding: 0 20px 0 20px !important;
+            & .title {
+                font-size: 1.5em;
+            }
+            & .heading {
+                font-size: 1.5em;
+            }
+            & .subheading {
+                font-size: 1.2em;
+            }
+            & p {
+                font-size: 1em;
+            }
+            & .avatar {
+                margin: 30px 0 30px 0;
+                & img {
+                    width: 150px;
+                    height: 150px;
+                }
+                & .someone_says {
+                    width: 100%;
+                    font-size: 18px;
+                    margin-top: 20px;
+                    margin-bottom: 40px;
+                }
+                & .someone {
+                    width: 100%;
+                    font-size: 1em;
+                }
+            }
+
+            .instructor_carousels {
+                width: 100% !important;
+                height: auto;
+                margin: 0 -20px 80px -20px;
+
+                .instructor_carousel {
+                    flex-direction: column;
+                    padding: 0 !important;
+                    & img {
+                        width: 100% !important;
+                        height: auto !important;
+                    }
+                    & .instructor_carousel_content {
+                        width: 100%;
+                        border: none !important;
+                        text-align: left !important;
+                        padding: 10px !important;
+
+                        & div:nth-child(1) {
+                            font-size: 20px !important;
+                        }
+
+                        & div:not(:nth-child(1)) {
+                            font-size: 14px !important;
+                            margin-top: 5px !important;
+                        }
+                    }
+                }
+
+                .carousel_control_icon {
+                    font-size: 40px !important;
+                    text-shadow:
+                        -1px -1px 0 white,
+                        1px -1px 0 white,
+                        -1px  1px 0 white,
+                        1px  1px 0 white;
+                }
+            }
+
+            .horses {
+                gap: 2% !important;
+                & .horse {
+                    width: 48% !important;
+                    & img {
+                        height: 200px !important;
+                    }
+                    & p {
+                        font-size: 0.9em !important;
+                    }
+                }
+            }
+        }
+    }
+    .footer {
+        font-size: 0.9em !important;
+        padding: 0 10px 0 10px !important;
+    }
+    /* end of file <home.blade.php>*/
+
+    /* for file <agenda.blade.php>*/
+    .agenda_content_main {
+        width: 1000px;
+        & .side_nav {
+            display: none !important;
+        }
+        & .main_agenda {
+            width: 100%;
+            & .agenda_content {
+                & .current_timeline {
+                    width: 1000px;
+                }
+            }
+        }
+    }
+    /* end of file <agenda.blade.php>*/
+}
+/* end of mobile layout */
